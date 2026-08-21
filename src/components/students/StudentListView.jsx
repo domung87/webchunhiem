@@ -41,7 +41,7 @@ export default function StudentListView({
             <span>{teacher.fullName} ({teacher.title})</span>
           </div>
           <h2 className="text-xl font-black text-slate-800">
-            Danh sách Học sinh Lớp 5A4 ({filteredStudents.length}/{students.length})
+            Danh sách Học sinh {classConfig.className || "Lớp 6A1"} ({filteredStudents.length}/{students.length})
           </h2>
           <p className="text-xs text-slate-500 mt-0.5">
             Bấm vào bất kỳ thẻ học sinh nào để xem chi tiết lịch sử điểm, chuỗi ngày tốt và điểm mạnh.

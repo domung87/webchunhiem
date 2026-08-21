@@ -222,7 +222,7 @@ export default function DashboardView({
                 <Crown className="w-5 h-5 text-amber-500" />
                 <span>Top 4 Học sinh dẫn đầu tuần này</span>
               </h3>
-              <p className="text-xs text-slate-500">Tuyên dương thành tích xuất sắc nhất Lớp 5A4</p>
+              <p className="text-xs text-slate-500">Tuyên dương thành tích xuất sắc nhất {classConfig.className || "Lớp 6A1"}</p>
             </div>
             <button
               onClick={() => setActiveTab("honor")}

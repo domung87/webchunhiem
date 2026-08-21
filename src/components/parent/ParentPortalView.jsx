@@ -14,7 +14,7 @@ export default function ParentPortalView({
 
   // Generate new code for a student
   const handleRegenerateCode = (studentId) => {
-    const newCode = `LHHP-5A4-${Math.random().toString(36).substring(2, 6).toUpperCase()}`;
+    const newCode = `LHHP-6A1-${Math.random().toString(36).substring(2, 6).toUpperCase()}`;
     const updated = students.map((s) => (s.id === studentId ? { ...s, accessCode: newCode } : s));
     setStudents(updated);
   };

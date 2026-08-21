@@ -29,7 +29,7 @@ export const excelService = {
     const ws = XLSX.utils.json_to_sheet(templateData);
     const wb = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(wb, ws, "Mau_Danh_Sach_Hoc_Sinh");
-    XLSX.writeFile(wb, "Mau_Danh_Sach_Hoc_Sinh_5A4.xlsx");
+    XLSX.writeFile(wb, "Mau_Danh_Sach_Hoc_Sinh_6A1.xlsx");
   },
 
   // Parse Excel File with Smart Column Auto-Detection
@@ -101,7 +101,7 @@ export const excelService = {
               strengths: ["Chăm chỉ"],
               parentName: parentKey ? String(row[parentKey]).trim() : "",
               parentPhone: phoneKey ? String(row[phoneKey]).trim() : "",
-              accessCode: `LHHP-5A4-${Math.random().toString(36).substring(2, 6).toUpperCase()}`,
+              accessCode: `LHHP-6A1-${Math.random().toString(36).substring(2, 6).toUpperCase()}`,
               attendance: "PRESENT",
               avatarColor: randomColor,
               initials,

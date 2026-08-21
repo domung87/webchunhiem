@@ -69,7 +69,7 @@ export default function ParentStudentPublicView({
             <form onSubmit={handleLookup} className="space-y-4">
               <div>
                 <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
-                  Nhập mã tra cứu riêng của con (VD: LHHP-5A4-BA01)
+                  Nhập mã tra cứu riêng của con (VD: LHHP-6A1-BA01)
                 </label>
                 <div className="relative">
                   <input

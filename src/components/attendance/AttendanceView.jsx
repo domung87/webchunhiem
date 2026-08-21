@@ -30,7 +30,7 @@ export default function AttendanceView({ students, setStudents, classConfig }) {
             <span>Điểm Danh Chuyên Cần Hàng Ngày</span>
           </div>
           <h2 className="text-xl font-black text-slate-800">
-            Quản lý chuyên cần Lớp 5A4 — Ngày {new Date().toLocaleDateString("vi-VN")}
+            Quản lý chuyên cần {classConfig.className || "Lớp 6A1"} — Ngày {new Date().toLocaleDateString("vi-VN")}
           </h2>
           <p className="text-xs text-slate-500 mt-0.5">
             Cập nhật tức thì trạng thái có mặt, đi muộn hoặc nghỉ học của học sinh.

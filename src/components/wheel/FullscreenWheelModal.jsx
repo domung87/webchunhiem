@@ -162,7 +162,7 @@ export default function FullscreenWheelModal({ candidateList, onClose }) {
       <div className="w-full flex items-center justify-between">
         <div className="flex items-center gap-3">
           <span className="w-4 h-4 bg-rose-500 rounded-full animate-ping"></span>
-          <h2 className="text-xl font-black">VÒNG QUAY MAY MẮN TRÌNH CHIẾU — LỚP 5A4</h2>
+          <h2 className="text-xl font-black">VÒNG QUAY MAY MẮN TRÌNH CHIẾU — LỚP 6A1</h2>
         </div>
         <button
           onClick={onClose}

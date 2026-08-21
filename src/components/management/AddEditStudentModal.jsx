@@ -39,7 +39,7 @@ export default function AddEditStudentModal({ student, totalGroups, onSave, onCl
       strengths: student ? student.strengths : ["Ngoan ngoãn"],
       parentName: parentName.trim(),
       parentPhone: parentPhone.trim(),
-      accessCode: student ? student.accessCode : `LHHP-5A4-${Math.random().toString(36).substring(2, 6).toUpperCase()}`,
+      accessCode: student ? student.accessCode : `LHHP-6A1-${Math.random().toString(36).substring(2, 6).toUpperCase()}`,
       attendance: student ? student.attendance : "PRESENT",
       avatarColor: student ? student.avatarColor : randomColor,
       initials,
@@ -59,7 +59,7 @@ export default function AddEditStudentModal({ student, totalGroups, onSave, onCl
             <X className="w-5 h-5" />
           </button>
           <h3 className="text-xl font-bold">{student ? "Sửa Thông Tin Học Sinh" : "Thêm Học Sinh Mới"}</h3>
-          <p className="text-xs text-blue-100 mt-1">Cập nhật hồ sơ học sinh cho Lớp 5A4</p>
+          <p className="text-xs text-blue-100 mt-1">Cập nhật hồ sơ học sinh cho Lớp 6A1</p>
         </div>
 
         <form onSubmit={handleSubmit} className="p-6 space-y-4 max-h-[75vh] overflow-y-auto">

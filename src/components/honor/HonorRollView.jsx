@@ -24,7 +24,7 @@ export default function HonorRollView({ students, classConfig }) {
               <Trophy className="w-4 h-4 text-amber-300 fill-amber-300" />
               <span>BẢNG VÀNG TUYÊN DƯƠNG TUẦN {classConfig.currentWeek}</span>
             </div>
-            <h2 className="text-2xl font-black">Vinh Danh Học Sinh Xuất Sắc Lớp 5A4</h2>
+            <h2 className="text-2xl font-black">Vinh Danh Học Sinh Xuất Sắc {classConfig.className || "Lớp 6A1"}</h2>
             <p className="text-sm text-blue-100 mt-1 max-w-xl">
               Tôn vinh những cố gắng không ngừng nghỉ, tinh thần học tập tích cực và lòng nhân ái.
             </p>

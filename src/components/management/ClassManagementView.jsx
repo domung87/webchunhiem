@@ -150,7 +150,7 @@ export default function ClassManagementView({
 
   // 9. Reset sample data
   const handleResetSample = () => {
-    if (confirm("⚠️ Thầy/Cô có muốn khôi phục dữ liệu mẫu ban đầu cho Lớp 5A4 (Cô Đỗ Mừng)?")) {
+    if (confirm("⚠️ Thầy/Cô có muốn khôi phục dữ liệu mẫu ban đầu cho Lớp 6A1 (Cô Đỗ Mừng)?")) {
       const data = storageService.resetToSampleData();
       setTeacher(data.teacher);
       setClassConfig(data.classConfig);
@@ -381,7 +381,7 @@ export default function ClassManagementView({
             onClick={handleResetSample}
             className="text-[11px] font-bold text-slate-400 hover:text-rose-600 transition block mx-auto pt-1"
           >
-            Khôi phục dữ liệu mẫu ban đầu (Lớp 5A4)
+            Khôi phục dữ liệu mẫu ban đầu (Lớp 6A1)
           </button>
         </div>
       </div>
