@@ -118,6 +118,7 @@ export default function App() {
             <DashboardView
               teacher={teacher}
               classConfig={classConfig}
+              setClassConfig={setClassConfig}
               students={students}
               activities={activities}
               setActiveTab={setActiveTab}

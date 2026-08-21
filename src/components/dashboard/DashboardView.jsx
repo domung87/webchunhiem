@@ -11,11 +11,13 @@ import {
   Gift,
   ArrowRight,
   Flame,
+  ChevronDown,
 } from "lucide-react";
 
 export default function DashboardView({
   teacher,
   classConfig,
+  setClassConfig,
   students,
   activities,
   setActiveTab,
@@ -72,12 +74,28 @@ export default function DashboardView({
             </p>
           </div>
 
-          <div className="bg-white/15 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-right min-w-[200px]">
-            <span className="text-xs text-blue-200 font-medium">Tuần học hiện tại</span>
-            <div className="text-2xl font-black text-white mt-0.5">
-              Tuần {classConfig.currentWeek}
+          <div className="bg-white/15 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-right min-w-[210px] shadow-inner">
+            <span className="text-xs text-blue-200 font-semibold block mb-1">
+              Chọn tuần học (1 – 35)
+            </span>
+            <div className="relative inline-block w-full">
+              <select
+                value={classConfig.currentWeek || 1}
+                onChange={(e) =>
+                  setClassConfig &&
+                  setClassConfig({ ...classConfig, currentWeek: Number(e.target.value) })
+                }
+                className="w-full bg-white/20 hover:bg-white/30 text-white font-black text-xl py-1.5 pl-3 pr-8 rounded-xl border border-white/30 focus:outline-none focus:ring-2 focus:ring-amber-300 cursor-pointer text-right appearance-none transition"
+              >
+                {Array.from({ length: 35 }, (_, i) => i + 1).map((weekNum) => (
+                  <option key={weekNum} value={weekNum} className="text-slate-800 font-bold bg-white text-base">
+                    Tuần {weekNum}
+                  </option>
+                ))}
+              </select>
+              <ChevronDown className="w-4 h-4 text-white absolute right-2.5 top-3 pointer-events-none" />
             </div>
-            <p className="text-[11px] text-blue-100 mt-0.5">Mốc: {classConfig.startDate}</p>
+            <p className="text-[11px] text-blue-100 mt-1 font-light">Mốc: {classConfig.startDate}</p>
           </div>
         </div>
       </div>
