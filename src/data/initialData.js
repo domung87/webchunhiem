@@ -5,7 +5,7 @@ export const initialTeacher = {
   title: "Giáo viên chủ nhiệm",
   schoolName: "Trường THCS Khánh Hà",
   className: "Lớp 5A4",
-  academicYear: "2025-2026",
+  academicYear: "2026-2027",
   avatar: "CM",
   avatarBg: "bg-brand-600",
   bio: "Giáo viên chủ nhiệm Lớp 5A4 — Tâm huyết, sáng tạo và luôn đồng hành cùng học sinh Hạnh Phúc.",
@@ -16,9 +16,9 @@ export const initialTeacher = {
 
 export const initialClassConfig = {
   className: "Lớp 5A4",
-  classCode: "LHHP-5A4-2025",
+  classCode: "LHHP-5A4-2026",
   schoolName: "Trường THCS Khánh Hà",
-  academicYear: "2025-2026",
+  academicYear: "2026-2027",
   totalGroups: 4,
   scoreMode: "AVG", // "TOTAL" hoặc "AVG"
   currentWeek: 12,

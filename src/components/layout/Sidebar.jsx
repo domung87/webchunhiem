@@ -66,7 +66,7 @@ export default function Sidebar({
               <div>
                 <h3 className="font-bold text-sm leading-none">{classConfig.className || "Lớp 5A4"}</h3>
                 <p className="text-[11px] text-blue-100 mt-1 font-light">
-                  Năm học: {classConfig.academicYear || "2025-2026"}
+                  Năm học: {classConfig.academicYear || "2026-2027"}
                 </p>
               </div>
             </div>

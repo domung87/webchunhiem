@@ -40,6 +40,7 @@ export default function ClassManagementView({
   const [teacherNameInput, setTeacherNameInput] = useState(teacher.fullName);
   const [teacherTitleInput, setTeacherTitleInput] = useState(teacher.title);
   const [classNameInput, setClassNameInput] = useState(classConfig.className);
+  const [academicYearInput, setAcademicYearInput] = useState(classConfig.academicYear);
   const [totalGroupsInput, setTotalGroupsInput] = useState(classConfig.totalGroups);
 
   // 1. Delete student
@@ -97,6 +98,7 @@ export default function ClassManagementView({
     const updated = {
       ...classConfig,
       className: classNameInput,
+      academicYear: academicYearInput,
       totalGroups: Number(totalGroupsInput),
     };
     setClassConfig(updated);
@@ -449,6 +451,16 @@ export default function ClassManagementView({
                   type="text"
                   value={classNameInput}
                   onChange={(e) => setClassNameInput(e.target.value)}
+                  className="w-full px-3 py-2 border rounded-xl"
+                />
+              </div>
+              <div>
+                <label className="block font-bold text-slate-700 mb-1">Năm học</label>
+                <input
+                  type="text"
+                  value={academicYearInput}
+                  onChange={(e) => setAcademicYearInput(e.target.value)}
+                  placeholder="2026-2027"
                   className="w-full px-3 py-2 border rounded-xl"
                 />
               </div>
