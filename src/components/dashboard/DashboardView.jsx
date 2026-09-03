@@ -14,6 +14,8 @@ import {
   ChevronDown,
 } from "lucide-react";
 
+import WelcomeBannerModal from "./WelcomeBannerModal";
+
 export default function DashboardView({
   teacher,
   classConfig,
@@ -22,6 +24,7 @@ export default function DashboardView({
   activities,
   setActiveTab,
 }) {
+  const [isWelcomeModalOpen, setIsWelcomeModalOpen] = useState(false);
   // 1. Greeting by VN Time
   const getVnGreeting = () => {
     const hour = new Date().getHours();
@@ -72,6 +75,14 @@ export default function DashboardView({
             <p className="text-sm text-blue-100 mt-1 max-w-xl font-light">
               Một lớp học tích cực được tạo nên từ những hành động nhỏ mỗi ngày. Hãy cùng biến mọi nỗ lực thành niềm vui và sự vinh danh!
             </p>
+
+            <button
+              onClick={() => setIsWelcomeModalOpen(true)}
+              className="mt-3 inline-flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-500 hover:to-amber-600 text-slate-950 font-black text-xs rounded-xl shadow-lg shadow-amber-500/20 transition transform hover:scale-105"
+            >
+              <Sparkles className="w-4 h-4 fill-current" />
+              <span>🎉 Trình chiếu Maket Chào Năm Học Mới</span>
+            </button>
           </div>
 
           <div className="bg-white/15 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-right min-w-[210px] shadow-inner">
@@ -284,6 +295,15 @@ export default function DashboardView({
           </div>
         </div>
       </div>
+
+      {/* Welcome Banner Modal */}
+      {isWelcomeModalOpen && (
+        <WelcomeBannerModal
+          teacher={teacher}
+          classConfig={classConfig}
+          onClose={() => setIsWelcomeModalOpen(false)}
+        />
+      )}
     </div>
   );
 }
